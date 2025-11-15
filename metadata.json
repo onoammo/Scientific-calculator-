@@ -1,0 +1,5 @@
+{
+  "name": "Copy of  Scientific Calculator",
+  "description": "A modern, responsive scientific calculator with a calculation history tape. It supports standard arithmetic operations as well as trigonometric (sin, cos, tan) and logarithmic functions.",
+  "requestFramePermissions": []
+}
